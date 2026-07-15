@@ -1,6 +1,7 @@
 # Hi, I'm David Rio Christian 👋
 
 💻 **Web Developer | Full-Stack Development Enthusiast | Data Scientist**
+
 🚀 Building scalable web applications with modern technologies and continuously improving my software engineering skills.
 
 I am a web developer with a strong interest in **full-stack development and software engineering**. I enjoy creating web applications by combining frontend interfaces, backend logic, database architecture, and deployment workflows.
