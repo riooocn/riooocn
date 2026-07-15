@@ -12,7 +12,7 @@ My current focus is developing applications using **Laravel, Next.js, React, and
 
 ## 🚀 About Me
 
-* 🎓 Informatics Student at **Universitas Sanata Dharma, Yogyakarta**
+* 🎓 Bachelor's Degree in **Informatics**, Universitas Sanata Dharma
 * 💻 Interested in **Full-Stack Web Development**
 * 🌐 Experienced in building web applications using **Laravel, PHP, MySQL, and Next.js**
 * 🤖 Familiar with **AI-assisted development** using AI tools integrated into development environments
