@@ -1,11 +1,11 @@
 # Hi, I'm David Rio Christian 👋
 
-💻 **Fresh Graduate Informatics Student | Web Developer Enthusiast**
-🌱 Passionate about building web applications, learning new technologies, and creating solutions through software development.
+💻 **Web Developer | Full-Stack Development Enthusiast | Data Scientist**
+🚀 Building scalable web applications with modern technologies and continuously improving my software engineering skills.
 
-I am an Informatics student with an interest in **Web Development and Software Engineering**. I enjoy developing applications from designing database structures, creating backend logic, building responsive interfaces, to deploying applications into production environments.
+I am a web developer with a strong interest in **full-stack development and software engineering**. I enjoy creating web applications by combining frontend interfaces, backend logic, database architecture, and deployment workflows.
 
-Currently, I focus on improving my skills in **Laravel, Next.js, React, and modern web development practices** while exploring how AI tools can improve the software development workflow.
+My current focus is developing applications using **Laravel, Next.js, React, and modern development practices**, while utilizing AI-assisted tools to enhance productivity, improve problem-solving, and maintain code quality.
 
 ---
 
